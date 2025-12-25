@@ -1,0 +1,74 @@
+[
+  {
+    "directory": "C:\\Users\\zezo_\\Desktop\\Programming\\ChatApp\\build",
+    "command": "D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe /Zi /EHsc /D_AMD64_ /W4 /MD /nologo /utf-8 /std:c17 /arch:AVX /I..\\include /I..\\external\\include\\ /I\"D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\include\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\shared\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\um\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt\" /O2 /c ..\\Main.c",
+    "file": "..\\Main.c",
+    "output": "Main.obj"
+  },
+  {
+    "directory": "C:\\Users\\zezo_\\Desktop\\Programming\\ChatApp\\build",
+    "command": "D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe /Zi /EHsc /D_AMD64_ /W4 /MD /nologo /utf-8 /std:c17 /arch:AVX /I..\\include /I..\\external\\include\\ /I\"D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\include\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\shared\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\um\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt\" /O2 /c ..\\src\\util.c",
+    "file": "..\\src\\util.c",
+    "output": "util.obj"
+  },
+  {
+    "directory": "C:\\Users\\zezo_\\Desktop\\Programming\\ChatApp\\build",
+    "command": "D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe /Zi /EHsc /D_AMD64_ /W4 /MD /nologo /utf-8 /std:c17 /arch:AVX /I..\\include /I..\\external\\include\\ /I\"D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\include\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\shared\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\um\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt\" /O2 /c ..\\src\\arena.c",
+    "file": "..\\src\\arena.c",
+    "output": "arena.obj"
+  },
+  {
+    "directory": "C:\\Users\\zezo_\\Desktop\\Programming\\ChatApp\\build",
+    "command": "D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe /Zi /EHsc /D_AMD64_ /W4 /MD /nologo /utf-8 /std:c17 /arch:AVX /I..\\include /I..\\external\\include\\ /I\"D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\include\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\shared\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\um\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt\" /O2 /c ..\\src\\base_graphics.c",
+    "file": "..\\src\\base_graphics.c",
+    "output": "base_graphics.obj"
+  },
+  {
+    "directory": "C:\\Users\\zezo_\\Desktop\\Programming\\ChatApp\\build",
+    "command": "D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe /Zi /EHsc /D_AMD64_ /W4 /MD /nologo /utf-8 /std:c17 /arch:AVX /I..\\include /I..\\external\\include\\ /I\"D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\include\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\shared\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\um\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt\" /O2 /c ..\\src\\simple_font.c",
+    "file": "..\\src\\simple_font.c",
+    "output": "simple_font.obj"
+  },
+  {
+    "directory": "C:\\Users\\zezo_\\Desktop\\Programming\\ChatApp\\build",
+    "command": "D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe /Zi /EHsc /D_AMD64_ /W4 /MD /nologo /utf-8 /std:c17 /arch:AVX /I..\\include /I..\\external\\include\\ /I\"D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\include\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\shared\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\um\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt\" /O2 /c ..\\src\\font.c",
+    "file": "..\\src\\font.c",
+    "output": "font.obj"
+  },
+  {
+    "directory": "C:\\Users\\zezo_\\Desktop\\Programming\\ChatApp\\build",
+    "command": "D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe /Zi /EHsc /D_AMD64_ /W4 /MD /nologo /utf-8 /std:c17 /arch:AVX /I..\\include /I..\\external\\include\\ /I\"D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\include\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\shared\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\um\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt\" /O2 /c ..\\src\\client.c",
+    "file": "..\\src\\client.c",
+    "output": "client.obj"
+  },
+  {
+    "directory": "C:\\Users\\zezo_\\Desktop\\Programming\\ChatApp\\build",
+    "command": "D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe /Zi /EHsc /D_AMD64_ /W4 /MD /nologo /utf-8 /std:c17 /arch:AVX /I..\\include /I..\\external\\include\\ /I\"D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\include\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\shared\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\um\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt\" /O2 /c ..\\src\\socket.c",
+    "file": "..\\src\\socket.c",
+    "output": "socket.obj"
+  },
+  {
+    "directory": "C:\\Users\\zezo_\\Desktop\\Programming\\ChatApp\\build",
+    "command": "D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe /Zi /EHsc /D_AMD64_ /W4 /MD /nologo /utf-8 /std:c17 /arch:AVX /I..\\include /I..\\external\\include\\ /I\"D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\include\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\shared\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\um\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt\" /O2 /c ..\\src\\event_poll.c",
+    "file": "..\\src\\event_poll.c",
+    "output": "event_poll.obj"
+  },
+  {
+    "directory": "C:\\Users\\zezo_\\Desktop\\Programming\\ChatApp\\build",
+    "command": "D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe /Zi /EHsc /D_AMD64_ /W4 /MD /nologo /utf-8 /std:c17 /arch:AVX /I..\\include /I..\\external\\include\\ /I\"D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\include\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\shared\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\um\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt\" /O2 /c ..\\src\\ui.c",
+    "file": "..\\src\\ui.c",
+    "output": "ui.obj"
+  },
+  {
+    "directory": "C:\\Users\\zezo_\\Desktop\\Programming\\ChatApp\\build",
+    "command": "D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe /Zi /EHsc /D_AMD64_ /W4 /MD /nologo /utf-8 /std:c17 /arch:AVX /I..\\include /I..\\external\\include\\ /I\"D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\include\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\shared\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\um\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt\" /O2 /c ..\\external\\src\\glad.c",
+    "file": "..\\external\\src\\glad.c",
+    "output": "glad.obj"
+  },
+  {
+    "directory": "C:\\Users\\zezo_\\Desktop\\Programming\\ChatApp\\build",
+    "command": "D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe /Zi /EHsc /D_AMD64_ /W4 /MD /nologo /utf-8 /std:c17 /arch:AVX /I..\\include /I..\\external\\include\\ /I\"D:\\Programming\\Software\\msvc\\VC\\Tools\\MSVC\\14.50.35717\\include\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\shared\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\um\" /I\"D:\\Programming\\Software\\msvc\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt\" /O2 /c ..\\external\\src\\cJSON.c",
+    "file": "..\\external\\src\\cJSON.c",
+    "output": "cJSON.obj"
+  }
+]
